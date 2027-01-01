@@ -1,4 +1,4 @@
-<h1>Hi, I'm John, an IT Professional, pursuing Network Engineering & Security<br/></h1>
+<h1>Hi, I'm John, Infrastructure Engineer with Enterprise Cisco Networking <br/></h1>
 
 
 <h2>👨‍💻 Lab projects:</h2>
