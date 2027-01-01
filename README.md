@@ -23,6 +23,8 @@
 
 <h2> 📘 Certification:</h2>
 
+- CCNP ENCOR (in-progress)
+- CCNA
 - CompTIA Security+
 - CompTIA A+
 - [Google Cybersecurity Professional Certificate](https://www.credly.com/badges/93ff18ee-6195-4163-8e74-3c33c88714a4/linked_in_profile)
